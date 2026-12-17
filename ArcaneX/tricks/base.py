@@ -1,0 +1,9 @@
+from abc import ABC, abstractmethod
+
+class Trick(ABC):
+    @abstractmethod
+    def detect_trigger(self, frame, state): ...
+    @abstractmethod
+    def update(self, frame, state): ...
+    @abstractmethod
+    def render(self, frame): ...
